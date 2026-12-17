@@ -23,13 +23,14 @@ A project, or one study within it, is ready to share when:
 - [x] Create this hub: roadmap, learning tracker, findings log and principles.
 - [ ] Pin the four project repos and this hub on the GitHub profile (manual).
 - [ ] Confirm course statuses in the learning tracker.
-- [ ] Decide on the remaining open items: Credit PR #18 and Audit Desk PR #2 (old launcher work), and the unreviewed `iso-derek-patch-1` workflow branch in Audit Desk.
-- [ ] Add CI to Audit Desk. Its `main` has no workflow.
+- [ ] Close the reviewed leftovers. Credit PR #18 adds nothing `main` lacks. The Audit Desk `iso-derek-patch-1` workflow targets Python 3.10 and is superseded. Audit Desk PR #2 still has launchers that `main` lacks, so decide whether they are wanted.
+- [x] Add CI to Audit Desk: tests on Linux and Windows, plus the React build.
+- [x] Combine and merge the seven open Dependabot updates in Credit Risk Studio.
 
 ## Phase 1: Credit Risk Studio to publication
 
 - Frame the Taiwan data around its period: it was collected in 2005, around Taiwan's card-debt crisis. Verify this against Yeh & Lien (2009) before stating it.
-- Estimate the asset correlation ρ from U.S. credit-card charge-off rates (FRED), by maximum likelihood on the one-factor model, and compare it with Basel's 0.04.
+- [x] Estimate the asset correlation ρ from U.S. credit-card charge-off rates (FRED), by maximum likelihood on the one-factor model, and compare it with Basel's 0.04. Result: 0.026 (95% interval 0.014 to 0.100); see F7.
 - Show three loss views of the same portfolio: IFRS 9 ECL (stages 1–3, 12-month vs lifetime PD), Basel IRB capital, and simulated economic capital.
 - Reverse stress test: which PD shock and correlation exhaust a given capital buffer?
 - **Milestone:** first LinkedIn series (F1 with the estimated ρ, then the three-loss-numbers comparison).
