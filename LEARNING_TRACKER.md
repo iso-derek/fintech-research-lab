@@ -38,7 +38,7 @@ The "In my own words" column is deliberately left for me to fill in. If I can't 
 | CAPE and long-horizon returns | Yale | | Market Signal · `src/valuation.py` | Overlap-aware errors; non-overlapping check | In-sample | Out-of-sample test (Goyal & Welch) |
 | Event study around central-bank decisions | Yale | | Market Signal · `src/market_shock.py` | Returns recomputed from the CSV in tests | Announced changes, not surprises | Market-implied surprises |
 | Credit stress testing | Yale / RMFE | | Credit · `src/research.py`, `src/stress_dashboard.py` | Reconciliation tests | Uncalibrated presets | Macro scenarios anchored to historical episodes |
-| Correlated defaults (one-factor Vasicek) | Yale / RMFE | | Credit · `src/correlated_losses.py` | Matches the closed-form tail | ρ illustrative | Estimate ρ from charge-off data; Basel IRB capital |
+| Correlated defaults (one-factor Vasicek) | Yale / RMFE | | Credit · `src/correlated_losses.py`, `src/correlation_estimate.py` | Matches the closed-form tail; recovers known ρ from simulated histories | ρ from U.S. charge-offs, wide interval | Basel IRB capital |
 | Hedging with puts and futures (payoffs) | Yale | | Portfolio · `src/hedging.py` | Payoff tests | Payoffs at expiry only | — |
 | Black–Scholes, cost of carry, put–call parity | Yale / RMFE | | Portfolio · `src/hedge_pricing.py` | Textbook values (Hull); parity to 1e-9 | Constant historical volatility | Implied volatility (VIX); delta-hedging simulation |
 | Basis risk and hedge effectiveness | Yale | | Portfolio · `src/hedge_pricing.py` | Synthetic beta recovered | Stable correlation assumed | Rolling and crisis-period hedge ratios |
