@@ -49,7 +49,7 @@ The "In my own words" column is deliberately left for me to fill in. If I can't 
 | Monte Carlo simulation | RMFE | | Credit · `src/correlated_losses.py`; Portfolio · `src/modelling.py` | Analytic cross-check (credit) | — | Variance reduction; extreme value theory |
 | Discounted cash flow and valuation | Financial Modeling | | — | — | — | Reverse DCF on SEC data ("what growth is priced in") |
 | Capital structure, cost of capital, Merton model | Corporate Finance | | — | — | — | Distance-to-default linking Market Signal and Credit Risk Studio |
-| IFRS 9 expected credit loss; Basel IRB capital | RMFE / Corporate Finance | | Credit · `src/loss_measures.py` | Reproduces the CRE99 risk weights; economic capital matches simulation; bridges add up | 12-month PD assumed from a one-month label; illustrative stage 2 life and discount rate | Reverse stress test |
+| IFRS 9 expected credit loss; Basel IRB capital | RMFE / Corporate Finance | | Credit · `src/loss_measures.py` | Reproduces the CRE99 risk weights; economic capital matches simulation; bridges add up | 12-month PD assumed from a one-month label; illustrative stage 2 life and discount rate | Done: reverse stress test (F9) |
 | Anomaly detection with a fixed review budget | CS | | Audit Desk · `src/audit_research.py` | Chronological holdout | Synthetic labels | Year-end spending replication |
 | Point-in-time data, provenance, reproducibility | CS | | All projects | Hashes, seeded runs, CI | — | — |
 
