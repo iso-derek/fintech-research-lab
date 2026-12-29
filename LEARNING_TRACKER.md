@@ -45,7 +45,7 @@ The "In my own words" column is deliberately left for me to fill in. If I can't 
 | Diversification and risk contribution | Finance Fundamentals | | Portfolio · `src/analytics.py` | Contributions sum to 100% | Sample covariance | Factor risk decomposition |
 | Mean–variance optimisation and efficient frontier | Yale / RMFE | | Portfolio · `src/modelling.py` | Constraint checks | In-sample estimates | Robust optimisation; resampling |
 | Shrinkage covariance; risk parity | RMFE | | Portfolio · `src/robust_allocations.py` | Equal risk-contribution tests | Solver fallbacks recorded | — |
-| Sharpe, Sortino, drawdown, VaR and CVaR | Hedge Fund Metrics / RMFE | | Portfolio · `src/analytics.py` | Tests | One-day, historical | VaR backtests (Kupiec, Christoffersen); probabilistic and deflated Sharpe |
+| Sharpe, Sortino, drawdown, VaR and CVaR | Hedge Fund Metrics / RMFE | | Portfolio · `src/analytics.py` | Tests | One-day, historical | VaR backtests (Kupiec, Christoffersen). Done: probabilistic and deflated Sharpe (`src/sharpe_inference.py`, F10) |
 | Monte Carlo simulation | RMFE | | Credit · `src/correlated_losses.py`; Portfolio · `src/modelling.py` | Analytic cross-check (credit) | — | Variance reduction; extreme value theory |
 | Discounted cash flow and valuation | Financial Modeling | | — | — | — | Reverse DCF on SEC data ("what growth is priced in") |
 | Capital structure, cost of capital, Merton model | Corporate Finance | | — | — | — | Distance-to-default linking Market Signal and Credit Risk Studio |

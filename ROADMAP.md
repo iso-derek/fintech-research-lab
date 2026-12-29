@@ -49,7 +49,7 @@ A project, or one study within it, is ready to share when:
 
 ## Phase 3: Portfolio Lab
 
-- Apply the probabilistic and deflated Sharpe ratios to the seven-rule walk-forward study.
+- [x] Apply the probabilistic and deflated Sharpe ratios to the seven-rule walk-forward study. Result: equal weight survives the 7 rules tried (DSR 96.9%) but not 14; see F10.
 - Measure the cost of tail protection from 1990 to 2025: Black–Scholes puts priced with VIX as implied volatility, against the drawdowns avoided.
 - Study stock–bond correlation regimes and how 60/40 and risk parity behaved in 2022.
 - **Milestone:** an honest-evaluation post series.
