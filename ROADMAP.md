@@ -29,7 +29,7 @@ A project, or one study within it, is ready to share when:
 
 ## Phase 1: Credit Risk Studio to publication
 
-- Frame the Taiwan data around its period: it was collected in 2005, around Taiwan's card-debt crisis. Verify this against Yeh & Lien (2009) before stating it.
+- [x] Frame the Taiwan data around its period. Verified from the UCI page (April–September 2005) and Kang & Ma, BIS Quarterly Review, June 2007 (boom to 9% of GDP in 2005, bust in 2006). Yeh & Lien (2009) could not be read (publisher-blocked), so nothing is attributed to it.
 - [x] Estimate the asset correlation ρ from U.S. credit-card charge-off rates (FRED), by maximum likelihood on the one-factor model, and compare it with Basel's 0.04. Result: 0.026 (95% interval 0.014 to 0.100); see F7.
 - [x] Show three loss views of the same portfolio: IFRS 9 ECL (stages 1–3, 12-month vs lifetime PD), Basel IRB capital, and economic capital. Result: NT$32.8M, NT$20.5M and NT$16.2M; see F8.
 - [x] Reverse stress test: which PD shock and correlation exhaust a given capital buffer? Result: ×3.1 default odds; once in 54 to more than 1,000,000 years depending on correlation; see F9.
